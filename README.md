@@ -7,6 +7,12 @@ Bir spor salonu ve online koçluk hizmeti için geliştirdiğim, **Android ve iO
 
 ---
 
+## Ekran görüntüleri
+
+| Ana ekran | Antrenman programları | QR ile giriş | Gelişim takibi |
+|---|---|---|---|
+| <img src="ekran-goruntuleri/ana-ekran.png" width="200"> | <img src="ekran-goruntuleri/antrenman.png" width="200"> | <img src="ekran-goruntuleri/qr-giris.png" width="200"> | <img src="ekran-goruntuleri/gelisim.png" width="200"> |
+
 ## Ne işe yarıyor?
 
 Salonun günlük işlerini kâğıt, defter ve WhatsApp grupları yerine tek bir uygulamada topluyor: üye kaydı, ders takvimi, antrenman programları, ödemeler ve koç–üye iletişimi.
@@ -59,11 +65,6 @@ Salonun günlük işlerini kâğıt, defter ve WhatsApp grupları yerine tek bir
 - **Veritabanı:** Tabloları, yetkileri ve iş kurallarını (ders hakkı düşümü, paket tarihleri, ödeme durumu) Supabase üzerinde SQL migration dosyalarıyla adım adım kurdum.
 - **Test:** İş mantığı için 45'ten fazla otomatik test dosyası yazdım (ders takvimi, kazanç raporu, paket tarihleri, şifreleme vb.). Veritabanı fonksiyonları için ayrıca SQL testleri var.
 - **Sürüm kontrolü:** Git ile her özelliği ayrı dalda geliştirip birleştirdim (180'den fazla commit).
-- **Araçlar:** Android Studio, VS Code ve yapay zekâ destekli geliştirme aracı olarak Claude Code.
-
-## Proje durumu
-
-Uygulama müşteriyle birlikte test aşamasında. Google Play ve App Store yayını için hazırlık devam ediyor.
 
 ---
 
